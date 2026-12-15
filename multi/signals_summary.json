@@ -1,27 +1,27 @@
 {
  "M": {
-  "n_all": 3,
+  "n_all": 4,
   "win_all": 100,
-  "avg_all": 0.595,
+  "avg_all": 0.455,
   "n_monthly": 1,
   "win_monthly": 100,
   "avg_monthly": 0.072,
   "cum_monthly": 0.07,
   "maxdd_monthly": 0.0,
   "since": "2026-11-12",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "A": {
-  "n_all": 3,
-  "win_all": 33,
-  "avg_all": -1.271,
+  "n_all": 4,
+  "win_all": 50,
+  "avg_all": -0.636,
   "n_monthly": 1,
   "win_monthly": 0,
   "avg_monthly": -2.546,
   "cum_monthly": -2.55,
   "maxdd_monthly": 0.0,
   "since": "2026-11-12",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "L": {
   "n_all": 1,
@@ -33,31 +33,31 @@
   "cum_monthly": 1.64,
   "maxdd_monthly": 0.0,
   "since": "2026-11-13",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "RM": {
-  "n_all": 2,
+  "n_all": 3,
   "win_all": 100,
-  "avg_all": 0.803,
+  "avg_all": 0.654,
   "n_monthly": 1,
   "win_monthly": 100,
   "avg_monthly": 1.557,
   "cum_monthly": 1.56,
   "maxdd_monthly": 0.0,
   "since": "2026-11-13",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "JD": {
-  "n_all": 2,
+  "n_all": 3,
   "win_all": 0,
-  "avg_all": -4.371,
+  "avg_all": -4.725,
   "n_monthly": 1,
   "win_monthly": 0,
   "avg_monthly": -4.725,
   "cum_monthly": -4.72,
   "maxdd_monthly": 0.0,
   "since": "2026-11-13",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "OI": {
   "n_all": 2,
@@ -69,78 +69,90 @@
   "cum_monthly": 1.42,
   "maxdd_monthly": 0.0,
   "since": "2026-11-13",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "AP": {
-  "n_all": 2,
+  "n_all": 3,
   "win_all": 100,
-  "avg_all": 10.149,
+  "avg_all": 10.19,
   "n_monthly": 1,
   "win_monthly": 100,
   "avg_monthly": 10.065,
   "cum_monthly": 10.06,
   "maxdd_monthly": 0.0,
   "since": "2026-11-13",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
+ },
+ "RB": {
+  "n_all": 1,
+  "win_all": 100,
+  "avg_all": 1.735,
+  "n_monthly": 1,
+  "win_monthly": 100,
+  "avg_monthly": 1.735,
+  "cum_monthly": 1.74,
+  "maxdd_monthly": 0.0,
+  "since": "2026-11-17",
+  "updated": "2026-12-15"
  },
  "I": {
-  "n_all": 1,
-  "win_all": 0,
-  "avg_all": -0.077,
+  "n_all": 2,
+  "win_all": 50,
+  "avg_all": 0.516,
   "n_monthly": 1,
   "win_monthly": 0,
   "avg_monthly": -0.077,
   "cum_monthly": -0.08,
   "maxdd_monthly": 0.0,
   "since": "2026-11-16",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "CU": {
-  "n_all": 1,
+  "n_all": 2,
   "win_all": 0,
-  "avg_all": -10.566,
+  "avg_all": -9.473,
   "n_monthly": 1,
   "win_monthly": 0,
   "avg_monthly": -10.566,
   "cum_monthly": -10.57,
   "maxdd_monthly": 0.0,
   "since": "2026-11-16",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "MA": {
-  "n_all": 1,
+  "n_all": 2,
   "win_all": 100,
-  "avg_all": 0.622,
+  "avg_all": 0.538,
   "n_monthly": 1,
   "win_monthly": 100,
   "avg_monthly": 0.622,
   "cum_monthly": 0.62,
   "maxdd_monthly": 0.0,
   "since": "2026-11-16",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "SA": {
-  "n_all": 1,
-  "win_all": 100,
-  "avg_all": 0.179,
+  "n_all": 2,
+  "win_all": 50,
+  "avg_all": -0.561,
   "n_monthly": 1,
   "win_monthly": 100,
   "avg_monthly": 0.179,
   "cum_monthly": 0.18,
   "maxdd_monthly": 0.0,
   "since": "2026-11-16",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "LC": {
-  "n_all": 1,
+  "n_all": 2,
   "win_all": 100,
-  "avg_all": 2.46,
+  "avg_all": 4.873,
   "n_monthly": 1,
   "win_monthly": 100,
   "avg_monthly": 2.46,
   "cum_monthly": 2.46,
   "maxdd_monthly": 0.0,
   "since": "2026-11-16",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  }
 }
